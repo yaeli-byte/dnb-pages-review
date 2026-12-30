@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>עמודי D&amp;B להערות</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#071620);--ink:light-dark(#071620,#f0f8fa);--soft:light-dark(#51606b,#9fb0bd);--panel:light-dark(#f3f5f7,#10242f);--line:light-dark(#dde5ea,#26414e);--link:light-dark(#00718b,#80e7ff);--tint:light-dark(#d9f3fa,#0d3947);--field:light-dark(#8a9ba6,#5d7481);--out:light-dark(#af2d1d,#ff9c8f);--btn:light-dark(#071620,#5ccde7);--btnink:light-dark(#fff,#071620)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Heebo,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,figure{margin:0}ul{padding:0;list-style:none}
+h1,h2,h3{font-weight:500;line-height:1.15}
+a{color:var(--link)}
+button,textarea,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+.in{max-width:1240px;margin-inline:auto;padding-inline:max(16px,3vw)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 18px;border:0;border-radius:12px;background:var(--btn);color:var(--btnink);font-weight:500}
+.btn.alt{background:none;color:var(--ink);box-shadow:inset 0 0 0 1px var(--field)}
+.btn:disabled{opacity:.5;cursor:default}
+.txt{border:0;background:none;color:var(--link);min-height:44px;padding:0 4px;font-size:15px}
+.txt.sure{color:var(--out)}
+
+/* list */
+header{background:#071620;color:#f0f8fa;padding-block:clamp(32px,5vw,64px)}
+header h1{font-size:clamp(32px,4.4vw,48px)}
+header p{color:#bfe4ef;max-width:58ch;margin-top:14px;font-size:17px}
+.bar{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;padding-block:20px;min-height:84px}
+.grp h2{font-size:clamp(26px,3vw,34px);padding-block:36px 14px;border-bottom:1px solid var(--line)}
+.row{display:grid;grid-template-columns:120px minmax(0,1fr) 15rem 20px;gap:4px 24px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}
+.row:hover b{color:var(--link)}
+.row b{font-weight:500;font-size:18px}
+.row .pic{display:block;width:120px;aspect-ratio:16/10;border-radius:8px;background:var(--panel);object-fit:cover;object-position:top}
+.row small{font-size:15px;color:var(--soft)}
+.row svg{color:var(--soft)}
+#foot{padding-block:28px 64px;color:var(--soft);font-size:15px}
+
+/* tabs */
+.tab+.tab{margin-top:56px}
+.th{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:baseline;justify-content:space-between;margin-bottom:14px}
+.th h2{font-size:26px}.th a{padding-block:10px}
+.txt.go{min-height:0;padding:0;font-size:15px;text-decoration:underline}
+
+/* one page */
+#tools{position:sticky;top:0;z-index:3;background:var(--bg);border-bottom:1px solid var(--line)}
+#tools .in{max-width:1760px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;padding-block:10px}
+#tools h1{font-size:22px;flex:1 1 220px}
+#tools h1:focus{outline:0}
+.seg{display:flex;background:var(--panel);border-radius:12px;padding:4px}
+.seg button{border:0;background:none;border-radius:9px;min-height:40px;padding:4px 14px;font-size:15px}
+.seg button[aria-pressed=true]{background:var(--bg);box-shadow:0 1px 3px rgb(7 22 32/.18);font-weight:500}
+.work{max-width:1760px;margin-inline:auto;padding:20px max(16px,3vw) 80px;display:grid;grid-template-columns:minmax(0,1fr)}
+#add{text-decoration:none}
+.meta{display:flex;flex-wrap:wrap;gap:2px 20px;color:var(--soft);font-size:15px;margin-bottom:18px}
+.shots{display:grid;gap:24px;align-items:start}
+.shots.pair{grid-template-columns:1fr 1fr}
+figcaption{font-weight:500;margin-bottom:10px;display:flex;flex-wrap:wrap;gap:0 12px;align-items:baseline}
+figcaption small{font-weight:400;color:var(--soft);font-size:14px}
+.pan{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--panel)}
+.pan button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.pan img{display:block;width:100%;height:auto}
+.pan.big{overflow:auto;max-height:82vh}.pan.big button{width:max-content;cursor:zoom-out}.pan.big img{width:1440px;max-width:none}
+.phone .pan{max-width:392px;margin-inline:auto}.phone figcaption{max-width:392px;margin-inline:auto}
+.none{background:var(--panel);border-radius:12px;padding:36px 28px;color:var(--soft)}
+.none b{display:block;color:var(--ink);font-weight:500;font-size:18px;margin-bottom:4px}
+.pn{display:flex;justify-content:space-between;gap:16px;margin-top:28px}
+.pn a{padding-block:10px}
+
+@media(max-width:760px){
+ .row{grid-template-columns:88px minmax(0,1fr);gap:2px 14px}.row .pic{width:88px;grid-row:1/4}.row svg{display:none}.row b{font-size:17px;align-self:end}
+ #pair{display:none}.tab .shots.pair{grid-template-columns:minmax(0,1fr)}.seg button{font-size:14px}.seg{width:100%}.seg button{flex:1;padding-inline:4px}
+ #tools h1{font-size:19px;flex-basis:140px}
+ #add{position:fixed;z-index:4;inset-block-end:18px;inset-inline-start:16px;box-shadow:0 6px 20px rgb(7 22 32/.3)}.work{padding-bottom:110px}
+}
+</style>
+</head>
+<body>
+<main id="list">
+<header><div class="in">
+<h1>עמודי האתר: העיצוב הסופי מול המקור</h1>
+<p>בכל עמוד רואים את העיצוב הסופי ליד הקובץ המקורי. כדי לכתוב הערה או לצרף צילום מסך של מה שלא אהבתם, לוחצים על ״הוספת הערה״ בתוך העמוד.</p>
+</div></header>
+<div class="in">
+<div id="groups"></div>
+<p id="foot"></p>
+</div>
+</main>
+
+<main id="page" hidden>
+<div id="tools"><div class="in">
+<a class="btn alt" href="#all" id="back" style="text-decoration:none">כל העמודים</a>
+<h1 id="name" tabindex="-1"></h1>
+<a class="btn" id="add" target="_blank" rel="noopener">הוספת הערה</a>
+<div class="seg" id="seg" role="group" aria-label="מה להציג"><button type="button" id="pair" data-v="pair">זה מול זה</button><button type="button" id="v-t" data-v="t">טאבים</button><button type="button" id="v-n" data-v="n">סופי</button><button type="button" id="v-h" data-v="h">מקור</button></div>
+</div></div>
+<div class="work">
+<section>
+<div class="meta" id="meta"></div>
+<div class="shots" id="shots"></div>
+<nav class="pn" id="pn" aria-label="מעבר בין עמודים"></nav>
+</section>
+</div>
+
+</main>
+
+<script src="pages.js"></script>
+<script src="shots.js"></script>
+<script src="tabs.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),P=window.PAGES||[],S=window.SHOTS||{},T=window.TABS||{},STG='https://yaeli-byte.github.io/dnb-stage/',FORM='https://forms.monday.com/forms/cf26b3eaf381435e092fa61b2d2c0949?r=use1&page=';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const name=p=>`<bdi>${esc(p.t).replace(/\+$/,'+\u200e')}</bdi>`;
+const srcTxt=p=>p.src===1?(p.ready?'סופי ומקור':'מקור בלבד'):p.src==='empty'?'הקובץ המקורי ריק':'אין קובץ מקורי';
+let view='pair',cur=null;
+$('groups').innerHTML=[...new Set(P.map(p=>p.g))].map(g=>`<section class="grp"><h2>${esc(g)}</h2>${P.filter(p=>p.g===g).map(p=>`<a class="row" id="r-${p.id}" href="#${p.id}">${S[p.id]?.n?`<img class="pic" src="img/${p.id}-t.webp" alt="" loading="lazy">`:'<span class="pic"></span>'}<b>${name(p)}</b><small>${p.ready?'':'העמוד עוד לא מוכן. '}${srcTxt(p)}</small><svg width="10" height="16" viewBox="0 0 10 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 1 2 8l6 7"/></svg></a>`).join('')}</section>`).join('');
+const fig=(p,k)=>{const L={n:'העיצוב הסופי',h:'הקובץ המקורי'}[k],s=S[p.id]?.[k];
+ if(!s)return `<figure><figcaption>${L}</figcaption><div class="none">${k==='h'?(p.src==='empty'?'<b>הקובץ המקורי ריק</b>הקובץ שהתקבל לעמוד הזה נפתח בלי תוכן.':'<b>אין קובץ מקורי</b>לא התקבל קובץ מקורי לעמוד הזה.'):'<b>העמוד עוד לא מוכן</b>העיצוב יופיע כאן כשיהיה מוכן.'}</div></figure>`;
+ const v=encodeURIComponent(S[p.id].at||'');
+ return `<figure><figcaption>${L}${k==='h'&&p.gap?'<small>חלק מהתמונות חסרות בקובץ שהתקבל</small>':''}</figcaption><div class="pan"><button type="button" data-z aria-label="הגדלה או הקטנה: ${L}"><img src="img/${p.id}-${k}.webp?v=${v}" width="${s[0]}" height="${s[1]}" alt="${L}: ${esc(p.t)}"></button></div></figure>`};
+const tabFig=(p,i,k)=>{const x=T[p.id][i],s=x[k],L=k==='n'?'העיצוב הסופי':'הקובץ המקורי';
+ if(!s)return `<figure><figcaption>${L}</figcaption><div class="none"><b>אין קובץ מקורי</b>לא התקבל קובץ מקורי לעמוד הזה.</div></figure>`;
+ return `<figure><figcaption>${L}</figcaption><div class="pan"><button type="button" data-z aria-label="הגדלה או הקטנה: ${L}, ${esc(x.t)}"><img src="img/${p.id}-tab${i}-${k}.webp?v=${x.at}" width="${s[0]}" height="${s[1]}" loading="lazy" alt="${L}: ${esc(x.t)}"></button></div></figure>`};
+const tabs=p=>T[p.id].map((x,i)=>`<section class="tab"><div class="th"><h2><bdi>${esc(x.t).replace(/\+$/,'+\u200e')}</bdi></h2><a href="${FORM+encodeURIComponent(p.t+' · טאב: '+x.t)}" target="_blank" rel="noopener">הערה על הטאב הזה</a></div><div class="shots pair">${tabFig(p,i,'n')}${tabFig(p,i,'h')}</div></section>`).join('');
+function draw(){const p=cur,narrow=matchMedia('(max-width:760px)').matches;let v=view;if(v==='t'&&!T[p.id])v='pair';if(narrow&&v==='pair')v='n';
+ $('v-t').hidden=!T[p.id];
+ document.querySelectorAll('#seg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));
+ $('shots').className=v==='t'?'':'shots '+(v==='pair'?'pair':'');
+ $('shots').innerHTML=v==='t'?tabs(p):v==='pair'?fig(p,'n')+fig(p,'h'):fig(p,v)}
+function show(p){cur=p;$('name').innerHTML=name(p);
+ const a=S[p.id]?.at;
+ $('meta').innerHTML=p.ready?`<a href="${STG+p.stg}.html" target="_blank" rel="noopener">פתיחת העמוד באתר הבדיקה</a><span>הצילום מ-${a?new Date(a).toLocaleDateString('he-IL',{day:'numeric',month:'numeric'}):''}. העמודים צולמו מאתר הבדיקה.</span>${T[p.id]?`<button type="button" class="txt go" data-v="t">השוואה טאב מול טאב (${T[p.id].length})</button>`:''}`:'';
+ const k=P.indexOf(p),pv=P[k-1],nx=P[k+1];
+ $('pn').innerHTML=(pv?`<a href="#${pv.id}">הקודם: ${name(pv)}</a>`:'<span></span>')+(nx?`<a href="#${nx.id}">הבא: ${name(nx)}</a>`:'');
+ $('add').href=FORM+encodeURIComponent(p.t);draw()}
+
+document.addEventListener('click',e=>{const q=s=>e.target.closest(s);let b;
+ if(b=q('[data-v]')){view=b.dataset.v;draw();if(b.closest('#meta'))scrollTo(0,0);return}
+ if(b=q('[data-z]')){const w=b.parentNode,r=b.getBoundingClientRect(),fx=(e.clientX-r.left)/r.width,fy=(e.clientY-r.top)/r.height,big=w.classList.toggle('big');if(!big)b.firstChild.style.width='';
+  if(big){const i=b.firstChild;if(i.naturalWidth<1440)i.style.width=i.getAttribute('width')+'px';w.scrollTop=fy*i.offsetHeight-w.clientHeight/2;const t=fx*i.offsetWidth-w.clientWidth/2;w.scrollLeft=getComputedStyle(w).direction==='rtl'?t-(w.scrollWidth-w.clientWidth):t;w.scrollIntoView({block:'nearest'})}}
+});
+matchMedia('(max-width:760px)').addEventListener('change',()=>cur&&draw());
+function route(go){const p=P.find(x=>x.id===location.hash.slice(1)),last=cur;$('list').hidden=!!p;$('page').hidden=!p;
+ if(p){if(p!==cur)show(p);if(go){scrollTo(0,0);$('name').focus({preventScroll:true})}}
+ else{cur=null;if(go&&last)$('r-'+last.id)?.scrollIntoView({block:'center'})}}
+addEventListener('hashchange',()=>route(true));
+$('foot').textContent='לחיצה על צילום בתוך עמוד מגדילה אותו.';
+route(false);
+}
+</script>
+</body>
+</html>
